@@ -1,5 +1,6 @@
 {
   "name": "plodon-first-bite-guide",
+  "description": "浦利顿《第一口辅食指南》公众号长图文",
   "private": true,
   "type": "module",
   "scripts": {
