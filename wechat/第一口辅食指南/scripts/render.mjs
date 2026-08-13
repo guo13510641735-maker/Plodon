@@ -56,4 +56,4 @@ for (let i = 0; i < slices.length; i++) {
 }
 
 await browser.close();
-console.log(`Rendered ${slices.length} slices + full-long.png -> ${outDir}`);
+console.log(`已导出 ${slices.length} 张切片和完整长图 -> ${outDir}`);
